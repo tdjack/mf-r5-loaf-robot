@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Loaf Achieved: a flour-dusted robot hoists its first lopsided sourdough.
+Coordinator revision: flour motes stay sparse enough that the loaf, not
+the dust, is the first thing a judge sees.
 
 Architecture: an ordered list of vector-like shapes (ellipses, rounded
 rectangles, capsules, polar blobs, thick polylines) is painted back-to-front
